@@ -13,6 +13,6 @@
     "db:create": "wrangler d1 create webhook-payload-check"
   },
   "devDependencies": {
-    "wrangler": "^3.91.0"
+    "wrangler": "^4.177.0"
   }
 }
